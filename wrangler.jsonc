@@ -1,1 +1,1 @@
-{"name":"vpngate-clean","main":"worker.js","compatibility_date":"2026-07-08"}
+{"name":"vpngate-clean","main":"index.js","compatibility_date":"2026-07-08","observability":{"enabled":true}}
